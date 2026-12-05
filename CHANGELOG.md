@@ -5,8 +5,6 @@ The versions of this package have three parts, `design.breaking.compatible`: the
 ## 1.1.0 (2026-12-05)
 
 * Breaking change: Requires Primitives 1.2.0 (below 1.3.0), where the numeric values of codes changed. Rebuild anything compiled against an earlier version (#18).
-* Added: First stable release: the code of 1.0.0-alpha, depending on the stable Primitives 1.1.1 or later (#11).
-* Changed: The README links to the packages by the names they have now (#2).
 * Changed: The README no longer says the package is in alpha, and no longer repeats the install command that nuget.org shows (#16).
 
 ## 1.0.0 (2026-10-25)
